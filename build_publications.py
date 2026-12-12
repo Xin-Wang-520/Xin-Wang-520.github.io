@@ -132,13 +132,14 @@ def render_page(papers, chinese):
   <a class="skip-link" href="#main">{label('Skip to content', '跳至正文')}</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{home}" aria-label="{label('Xin Wang home', 'Xin Wang 首页')}"><span class="brand-mark" aria-hidden="true">W</span><span lang="en">Xin Wang</span></a>
+      <a class="brand" href="{home}" aria-label="{label('Xin Wang home', 'Xin Wang 首页')}"><span lang="en">Xin Wang</span></a>
       <nav class="site-nav" aria-label="{label('Main navigation', '主导航')}">
         <a href="{home}">{label('Home', '首页')}</a>
-        <a href="{home}#news">{label('News', '动态')}</a>
-        <a href="{home}#imagery">{label('Imagery', '影像')}</a>
         <a href="{home}#research">{label('Research', '研究')}</a>
         <a href="{publications}" aria-current="page">{label('Publications', '论文')}</a>
+        <a href="{home}#news">{label('News', '动态')}</a>
+        <a href="{home}#software">{label('Software', '软件')}</a>
+        <a href="{home}#imagery">{label('Imagery', '影像')}</a>
         <a class="language-switch" href="{alternate}" hreflang="{other_lang}" lang="{other_lang}" aria-label="{label('切换到中文', 'Switch to English')}">{label('中文', 'EN')}</a>
       </nav>
     </div>

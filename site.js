@@ -63,7 +63,7 @@ if (lightbox && typeof lightbox.showModal === 'function') {
       event.preventDefault();
       const image = new Image();
       image.src = link.href;
-      image.alt = link.querySelector('img').alt;
+      image.alt = link.dataset.fullAlt || link.querySelector('img').alt;
       const caption = link.closest('figure').querySelector('figcaption').cloneNode(true);
       figure.replaceChildren(image, caption);
       lightbox.showModal();

@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#faf9f7">
   <meta name="description" content="Xin Wang 的学术主页。通过卫星雷达干涉测量，研究地震破裂与断层形变。">
   <title>Xin Wang · 地震与地表形变研究</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-CN" href="index-zh.html">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
 </head>
@@ -13,31 +15,68 @@
   <a class="skip-link" href="#main">跳至主要内容</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index-zh.html" aria-label="Xin Wang 首页"><span class="brand-mark" aria-hidden="true">W</span><span>Xin Wang</span></a>
+      <a class="brand" href="index-zh.html" aria-label="Xin Wang 首页"><span lang="en">Xin Wang</span></a>
       <nav class="site-nav" aria-label="主导航">
         <a href="index-zh.html" aria-current="page">首页</a>
-        <a href="#news">动态</a>
-        <a href="#imagery">影像</a>
         <a href="#research">研究</a>
         <a href="publications-zh.html">论文</a>
+        <a href="#news">动态</a>
+        <a href="#software">软件</a>
+        <a href="#imagery">影像</a>
         <a class="language-switch" href="index.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="hero-name">
-      <img class="hero-image" src="assets/himalayas-iss.webp" alt="夕阳照亮干城章嘉峰周围的山脊，云层覆在阴影中的山谷上。" fetchpriority="high">
-      <div class="wrap hero-content">
-        <p class="discipline"><span></span>地震大地测量与遥感</p>
-        <h1 id="hero-name" lang="en">Xin Wang</h1>
-        <p class="hero-lead">从太空观测地表形变</p>
-        <p class="hero-description">我利用卫星雷达影像，研究地震发生时断层如何破裂，以及两次地震之间应变如何积累。</p>
-        <div class="hero-actions"><a class="button button-light" href="#research">浏览研究</a><a class="button button-glass" href="publications-zh.html">查看论文</a><a class="hero-scholar" href="https://scholar.google.com/scholar?q=%22Near+instantaneously+triggered%22+OR+%22Interseismic+strain+accumulation+across+the+Tuolaishan%22+OR+%22interseismic+fault+slip+of+the+Lajishan+fault%22">在 Google 学术检索</a></div>
+    <section class="profile wrap" aria-labelledby="profile-name">
+      <div class="profile-bio">
+        <p class="discipline">地震大地测量</p>
+        <h1 id="profile-name" lang="en">Xin Wang</h1>
+        <p class="affiliation"><strong>博士研究生</strong><br>中国科学技术大学<br>地球和空间科学学院</p>
+        <p class="profile-intro">我研究断层在地震中怎样滑动，以及两次地震之间应变如何积累。我用卫星雷达干涉测量（InSAR）和地面观测，追踪青藏高原及其边缘的地表形变。</p>
+        <div class="profile-links">
+          <a href="mailto:xinw11@mail.ustc.edu.cn">邮箱</a>
+          <a href="https://scholar.google.com/scholar?q=%22Near+instantaneously+triggered%22+OR+%22Interseismic+strain+accumulation+across+the+Tuolaishan%22+OR+%22interseismic+fault+slip+of+the+Lajishan+fault%22">Google 学术检索</a>
+          <a href="https://orcid.org/0009-0002-1781-7693" lang="en">ORCID</a>
+          <a href="https://github.com/Xin-Wang-520" lang="en">GitHub</a>
+        </div>
       </div>
-      <a class="hero-caption" href="https://science.nasa.gov/earth/earth-observatory/sunlit-peaks-in-the-himalayas-146499/">干城章嘉峰，国际空间站摄于 2019 年 · NASA/JSC</a>
+      <figure class="profile-figure" id="dingri">
+        <a class="photo-link" href="assets/wang-2026-dingri-fig2.jpg" aria-label="放大查看定日地震完整论文图" data-full-alt="定日地震四条雷达轨道的缠绕相位、视线向位移和剖面。">
+          <img src="assets/dingri-sentinel1.webp" width="1250" height="575" fetchpriority="high" alt="哨兵一号升轨观测的定日地震。左图为以弧度表示的缠绕相位，右图为以米表示的视线向位移。">
+        </a>
+        <figcaption>
+          <h2>2025 年定日地震</h2>
+          <p>主破裂带以西有一小片区域移动了约 30 厘米。图（e）方框标出的这处异常，为识别一次可能的 Mw 5.9 余震提供了线索。</p>
+          <p class="photo-source"><a href="https://doi.org/10.1016/j.epsl.2026.120070">Wang 等（2026），图 2d–e</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="assets/wang-2026-dingri-fig2.jpg">完整论文图</a></p>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="research" class="wrap research" aria-labelledby="research-heading">
+      <div class="section-heading"><h2 id="research-heading">代表性研究</h2><a class="text-link" href="publications-zh.html">全部论文 <span aria-hidden="true">→</span></a></div>
+      <ol class="study-list">
+        <li class="study">
+          <time>2026</time>
+          <div class="study-body"><h3><a href="https://doi.org/10.1016/j.epsl.2026.120070">定日主震中隐藏的余震</a></h3>
+            <p>雷达观测与破裂模拟表明，2025 年定日主震很可能在发生后几乎立即触发了一次 Mw 5.9 余震。</p></div>
+          <cite lang="en">Earth and Planetary Science Letters</cite>
+        </li>
+        <li class="study">
+          <time>2026</time>
+          <div class="study-body"><h3><a href="https://doi.org/10.1016/j.asr.2026.07.038">积石山地震前后的断层滑动</a></h3>
+            <p>我们用 InSAR 研究了 2023 年积石山地震的破裂特征，以及拉脊山断层的震间滑动。</p></div>
+          <cite lang="en">Advances in Space Research</cite>
+        </li>
+        <li class="study">
+          <time>2025</time>
+          <div class="study-body"><h3><a href="https://doi.org/10.1007/s11600-024-01414-3">门源地震前，应变积累在哪里？</a></h3>
+            <p>哨兵一号时间序列和地面观测显示，两条断层交汇处的闭锁深度较浅，与 2022 年门源地震破裂区的位置吻合。</p></div>
+          <cite lang="en">Acta Geophysica</cite>
+        </li>
+      </ol>
     </section>
     <section class="wrap news" id="news" aria-labelledby="news-heading">
-      <div class="section-heading"><h2 id="news-heading">动态</h2></div>
+      <div class="section-heading"><h2 id="news-heading">动态与开放数据</h2></div>
       <ol class="news-list">
           <li>
             <figure class="news-figure">
@@ -92,13 +131,22 @@
           </li>
       </ol>
     </section>
+    <section id="software" class="wrap software" aria-labelledby="software-heading">
+      <div class="section-heading"><h2 id="software-heading">研究软件</h2></div>
+      <ul class="software-list">
+        <li><h3><a href="https://github.com/Xin-Wang-520/gmtsar-nisar-dinsar-workflow">用 GMTSAR 处理 NISAR 干涉数据 <span aria-hidden="true">↗</span></a></h3>
+          <p>从生成 NISAR 干涉图到利用分频谱方法校正电离层相位的处理脚本。</p></li>
+        <li><h3><a href="https://github.com/Xin-Wang-520/InSAR-Fault-Aware-Quadtree">考虑断层位置的四叉树降采样 <span aria-hidden="true">↗</span></a></h3>
+          <p>以委内瑞拉地震序列为例，对位移场做降采样，并为采样点提取高程和卫星视线方向。</p></li>
+      </ul>
+    </section>
     <section class="wrap imagery" id="imagery" aria-labelledby="imagery-heading">
-      <div class="section-heading"><h2 id="imagery-heading">从雷达卫星到地震干涉图</h2></div>
-      <p class="gallery-intro">雷达卫星从相近的轨道反复观测同一片地表。比较两次回波的相位，就能从干涉条纹中读出地表的位移。</p>
+      <div class="section-heading"><h2 id="imagery-heading">雷达卫星</h2></div>
+      <p class="gallery-intro">雷达卫星多次飞过同一区域，记录下的相位差可以用来测量地表位移。<a href="#dingri">定日地震干涉图</a>展示了哨兵一号的一组观测结果。</p>
       <div class="gallery">
         <figure>
           <a class="photo-link" href="assets/nisar.webp" aria-label="放大查看NISAR">
-            <img src="assets/nisar.webp" alt="NISAR 卫星部件在喷气推进实验室的热真空舱内接受测试。" decoding="async"><span class="zoom-icon" aria-hidden="true"></span>
+            <img loading="lazy" src="assets/nisar.webp" alt="NISAR 卫星部件在喷气推进实验室的热真空舱内接受测试。" decoding="async"><span class="zoom-icon" aria-hidden="true"></span>
           </a>
           <figcaption>
             <h3>NISAR</h3>
@@ -108,22 +156,12 @@
         </figure>
         <figure>
           <a class="photo-link" href="assets/sentinel-1.webp" aria-label="放大查看哨兵一号 B 星">
-            <img src="assets/sentinel-1.webp" alt="工程师将包覆金色隔热材料的哨兵一号 B 星安放在倾转测试台上。" decoding="async"><span class="zoom-icon" aria-hidden="true"></span>
+            <img loading="lazy" src="assets/sentinel-1.webp" alt="工程师将包覆金色隔热材料的哨兵一号 B 星安放在倾转测试台上。" decoding="async"><span class="zoom-icon" aria-hidden="true"></span>
           </a>
           <figcaption>
             <h3>哨兵一号 B 星</h3>
             <p>2016 年 3 月，工程师在库鲁为哨兵一号 B 星做发射前测试。哨兵一号系列使用 C 波段雷达。</p>
             <p class="photo-source"><a href="https://blogs.esa.int/eolaunches/2016/03/14/off-to-a-flying-start/">© ESA</a></p>
-          </figcaption>
-        </figure>
-        <figure class="observation">
-          <a class="photo-link map-image" href="assets/wang-2026-dingri-fig2.jpg" aria-label="放大查看定日地震论文图 2">
-            <img src="assets/wang-2026-dingri-fig2-preview.webp" width="880" height="905" alt="四行观测分别来自陆探一号升轨、哨兵一号升轨、ALOS-2 降轨和哨兵一号降轨。每行从左至右依次为干涉图、视线向位移及 A–A′ 剖面。" decoding="async"><span class="zoom-icon" aria-hidden="true"></span>
-          </a>
-          <figcaption>
-            <h3>定日地震的同震形变</h3>
-            <p>我们用四条雷达轨道观测了 2025 年定日地震。中列红框标出主破裂以西约 30 厘米的局部形变，这是识别一次 Mw 5.9 余震的重要线索。</p>
-            <p class="photo-source"><a href="https://doi.org/10.1016/j.epsl.2026.120070">Xin Wang 等（2026），图 2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="assets/wang-2026-dingri-fig2.jpg">查看高清原图</a></p>
           </figcaption>
         </figure>
       </div>
@@ -132,27 +170,6 @@
       <form method="dialog"><button autofocus>关闭</button></form>
       <figure></figure>
     </dialog>
-    <section id="research" class="wrap research" aria-labelledby="research-heading">
-      <div class="section-heading"><div><h2 id="research-heading">代表研究</h2></div><a class="text-link" href="publications-zh.html">全部论文</a></div>
-      <div class="study-grid">
-        <article class="study">
-          <div class="study-body">
-            <p class="study-meta"><time>2026</time><b aria-hidden="true">/</b>同震形变</p>
-            <h3><a href="https://doi.org/10.1016/j.epsl.2026.120070">定日地震中的<br>快速触发余震</a></h3>
-            <p>雷达观测与破裂模拟表明，定日主震很可能在发生的同时触发了一次 Mw 5.9 余震。</p>
-            <a class="study-link" href="https://doi.org/10.1016/j.epsl.2026.120070" aria-label="阅读定日地震研究论文">阅读论文<span aria-hidden="true" class="ext-icon"></span></a>
-          </div>
-        </article>
-        <article class="study">
-          <div class="study-body">
-            <p class="study-meta"><time>2025</time><b aria-hidden="true">/</b>震间形变</p>
-            <h3><a href="https://doi.org/10.1007/s11600-024-01414-3">门源地震前的<br>断层应变积累</a></h3>
-            <p>卫星雷达和地面观测显示，两条断层交汇处的闭锁深度较浅，位置与后来发生地震的破裂区吻合。</p>
-            <a class="study-link" href="https://doi.org/10.1007/s11600-024-01414-3" aria-label="阅读门源地震研究论文">阅读论文<span aria-hidden="true" class="ext-icon"></span></a>
-          </div>
-        </article>
-      </div>
-    </section>
     <section class="wrap interests" id="interests" aria-labelledby="interests-heading">
       <div class="interest-text"><h2 id="interests-heading">研究之外</h2>
         <p>科研之余，我喜欢打网球，也喜欢健身。</p>
