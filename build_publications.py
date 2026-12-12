@@ -135,6 +135,7 @@ def render_page(papers, chinese):
       <a class="brand" href="{home}" aria-label="{label('Xin Wang home', 'Xin Wang 首页')}"><span class="brand-mark" aria-hidden="true">W</span><span lang="en">Xin Wang</span></a>
       <nav class="site-nav" aria-label="{label('Main navigation', '主导航')}">
         <a href="{home}">{label('Home', '首页')}</a>
+        <a href="{home}#news">{label('News', '动态')}</a>
         <a href="{home}#imagery">{label('Imagery', '影像')}</a>
         <a href="{home}#research">{label('Research', '研究')}</a>
         <a href="{publications}" aria-current="page">{label('Publications', '论文')}</a>
